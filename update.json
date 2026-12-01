@@ -1,18 +1,17 @@
 {
-  "version": "1.1.1",
-  "tag": "v1.1.1",
+  "version": "1.1.2",
+  "tag": "v1.1.2",
   "date": "01.12.2026",
-  "releaseTitle": "NOVA 1.1.1 — Rust Engine + Obsidian Minimal + Updater Fix",
-  "size": 60547083,
-  "sha256": "918fb85edce21a3ce2e0acf71aa1e9905b193b05f2ae86130b9a8ee305a52c67",
-  "assetName": "app_v1.1.1.asar",
-  "assetUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/download/v1.1.1/app_v1.1.1.asar",
-  "htmlUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/tag/v1.1.1",
+  "releaseTitle": "NOVA 1.1.2 — Pure Native Shell + Rust Engine",
+  "size": 60398197,
+  "sha256": "f029d6fce72a8aed3faf2266eb6b554809e8b61646c2ee92dd1058e3c149cd4d",
+  "assetName": "app_v1.1.2.asar",
+  "assetUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/download/v1.1.2/app_v1.1.2.asar",
+  "htmlUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/tag/v1.1.2",
   "notes": [
-    "FIXED: Исправлена ошибка ENOENT при создании бэкапа app.asar — апдейтер переведён на Electron original-fs и бэкап перенесён в PowerShell-скрипт после выхода приложения",
-    "FIXED: Проверка обновлений переведена на GitHub API без 5-минутного кеша raw.githubusercontent.com — новые релизы видны мгновенно",
-    "RUST: Встроен нативный движок nova-engine.exe на Rust (1.5 МБ) — стриминг аудио, расшифровка AES-CTR, ранжирование рекомендаций и Win32-мониторинг без PowerShell",
-    "FIXED: Полностью исправлено воспроизведение песен — любой трек, волна, плейлист или поиск запускаются мгновенно через Rust-поток",
-    "NEW: Чистый матовый дизайн Obsidian Minimal без ИИ-пересвета, лагов и вылезающих скроллбаров"
+    "FIXED: Полностью отключена загрузка старого Next.js / WebGL интерфейса Яндекса на главной странице — оболочка NOVA больше никогда не сбрасывается гидратацией и не перекрывается старым интерфейсом 5.86.0",
+    "IMPROVED: Мгновенный запуск (~0.2 сек), снижение потребления RAM на ~400 МБ и 0% фоновой нагрузки GPU",
+    "RUST: Нативный движок nova-engine.exe (1.5 МБ) — воспроизведение, расшифровка AES-128-CTR, ранжирование рекомендаций и Win32-мониторинг",
+    "FIXED: Апдейтер на Electron original-fs + GitHub API без кеша"
   ]
 }

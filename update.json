@@ -1,18 +1,18 @@
 {
-  "version": "1.1.0",
-  "tag": "v1.1.0",
+  "version": "1.1.1",
+  "tag": "v1.1.1",
   "date": "01.12.2026",
-  "releaseTitle": "NOVA 1.1.0 — Rust Engine + Obsidian Minimal",
-  "size": 60546464,
-  "sha256": "6384324c925bad0f9463963bc46af1d6114597836874dc78cc9cbe040c013421",
-  "assetName": "app_v1.1.0.asar",
-  "assetUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/download/v1.1.0/app_v1.1.0.asar",
-  "htmlUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/tag/v1.1.0",
+  "releaseTitle": "NOVA 1.1.1 — Rust Engine + Obsidian Minimal + Updater Fix",
+  "size": 60547083,
+  "sha256": "918fb85edce21a3ce2e0acf71aa1e9905b193b05f2ae86130b9a8ee305a52c67",
+  "assetName": "app_v1.1.1.asar",
+  "assetUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/download/v1.1.1/app_v1.1.1.asar",
+  "htmlUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/tag/v1.1.1",
   "notes": [
+    "FIXED: Исправлена ошибка ENOENT при создании бэкапа app.asar — апдейтер переведён на Electron original-fs и бэкап перенесён в PowerShell-скрипт после выхода приложения",
+    "FIXED: Проверка обновлений переведена на GitHub API без 5-минутного кеша raw.githubusercontent.com — новые релизы видны мгновенно",
     "RUST: Встроен нативный движок nova-engine.exe на Rust (1.5 МБ) — стриминг аудио, расшифровка AES-CTR, ранжирование рекомендаций и Win32-мониторинг без PowerShell",
-    "FIXED: Полностью исправлено воспроизведение песен — любой трек, волна, плейлист или поиск запускаются мгновенно через Rust-поток с перемоткой, очередью и медиа-клавишами",
-    "NEW: Новый минималистичный матовый дизайн Obsidian Minimal — убран ИИ-пересвет, фиолетовый неон и лагающие blur/canvas-эффекты, 120 FPS без тормозов",
-    "FIXED: Исправлены вылезающие за края скроллбары модальных окон, жёлтый артефакт выделения таймкода и перекрытие старым интерфейсом Яндекса",
-    "IMPROVED: Однопроходная загрузка обновлений с GitHub и атомарная публикация релизов без риска HTTP 404"
+    "FIXED: Полностью исправлено воспроизведение песен — любой трек, волна, плейлист или поиск запускаются мгновенно через Rust-поток",
+    "NEW: Чистый матовый дизайн Obsidian Minimal без ИИ-пересвета, лагов и вылезающих скроллбаров"
   ]
 }

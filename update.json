@@ -1,19 +1,19 @@
 {
-  "version": "1.2.0",
-  "tag": "v1.2.0",
+  "version": "1.2.1",
+  "tag": "v1.2.1",
   "date": "01.12.2026",
-  "releaseTitle": "NOVA 1.2.0 — Liquid Glass, Моя волна Studio & Rust Core 1.2",
-  "size": 60564650,
-  "sha256": "d5bb312a5cfcb12d6c784cf30f271851798a0b274aaecb2cb8012802d397172e",
-  "assetName": "app_v1.2.0.asar",
-  "assetUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/download/v1.2.0/app_v1.2.0.asar",
-  "htmlUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/tag/v1.2.0",
+  "releaseTitle": "NOVA 1.2.1 — Native Rust Updater, Liquid Glass & Моя волна Studio",
+  "size": 60645401,
+  "sha256": "4489c6125261b8de95993774daa8d10268d464375908faa5893fa06c5d3b2b0a",
+  "assetName": "app_v1.2.1.asar",
+  "assetUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/download/v1.2.1/app_v1.2.1.asar",
+  "htmlUrl": "https://github.com/sipicynaana0-cmd/NOVA-YandexMusic/releases/tag/v1.2.1",
   "notes": [
-    "NEW: Полностью переработанное боковое меню в стиле тёмного оптического Liquid Glass без ИИ-пересвета — компактные группы, встроенные счётчики, без пустых заглушек",
-    "NEW: Отдельная студийная вкладка «Моя волна» с живой настройкой характера, настроения, жанрового фокуса и фильтров, а также превью очереди волны",
-    "NEW: Эквалайзер перенесён в новый многосекционный центр «Настройки» (5 вкладок: Звук и EQ, Внешний вид, Волна и Плеер, Аккаунт, Rust-движок и Обновления)",
-    "IMPROVED: Обновлённый аудио-тракт (Mastering Limiter без клиппинга, Bass Boost, Stereo Width 3D, Studio Hi-Fi, De-Noise, плавные фейды при паузе и переключении треков)",
-    "RUST: Движок nova-engine.exe v1.2.0 — нативный API-прокси с пулингом и кэшем, фоновый предзагрузчик следующего трека (gapless <5 мс) и параллельный микшер «Моей волны»",
-    "NEW: Фирменная иконка NOVA заменена во всём приложении, трее, заголовке окна и на рабочем столе"
+    "RUST: Апдейтер полностью переписан на нативный Rust (nova-updater.exe --apply-update) — больше никакого PowerShell, мгновенное ожидание процесса по Win32 PID, атомарная подмена app.asar и автоперезапуск",
+    "NEW: Переработанное боковое меню в стиле тёмного оптического Liquid Glass без ИИ-пересвета — группы, счётчики, убран Эквалайзер из меню",
+    "NEW: Отдельная студийная вкладка «Моя волна» с живой настройкой характера, настроения, жанра и фильтров + параллельный Rust-микшер",
+    "NEW: 5-вкладочный центр «Настройки» с перенесённым 10-полосным эквалайзером, Mastering Limiter, Bass Boost, Stereo Width 3D, De-Noise и Smooth Fade",
+    "RUST: Нативный API-прокси /api/* с кэшем и фоновый предзагрузчик следующего трека /prefetch (<5 мс)",
+    "NEW: Фирменная иконка NOVA заменена во всём приложении, окне, трее и на рабочем столе"
   ]
 }
